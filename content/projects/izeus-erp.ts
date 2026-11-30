@@ -1,9 +1,9 @@
 import type { Project } from "./types";
 
 const project: Project = {
-  id: 0,
+  id: 6,
   slug: "izeus-erp",
-  order: 2,
+  order: 6,
   title: { en: "iZeus-ERP", ar: "iZeus-ERP" },
   description: {
     en: "Independently designed, developed, and deployed a full-stack Enterprise Resource Planning (ERP) system from the ground up, integrating core business operations into a centralized platform that was successfully sold and implemented for clients. Architected scalable frontend and backend solutions to support business process automation and efficient data management. Collaborated directly with clients to gather requirements, customize workflows, and deliver solutions aligned with operational needs.",

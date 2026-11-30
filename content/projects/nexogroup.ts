@@ -1,9 +1,9 @@
 import type { Project } from "./types";
 
 const project: Project = {
-  id: 1,
+  id: 8,
   slug: "nexogroup",
-  order: 3,
+  order: 8,
   title: { en: "NexoGroup", ar: "NexoGroup" },
   description: {
     en: "NexoGroup - E-commerce platform for selling electronics products. including pc parts and other, it's has all the modern features and security. fully responsive and mobile first. designed by me. built from the ground up where user comes first.",

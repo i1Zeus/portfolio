@@ -1,9 +1,9 @@
 import type { Project } from "./types";
 
 const project: Project = {
-  id: 3,
+  id: 7,
   slug: "estore",
-  order: 5,
+  order: 7,
   title: { en: "Estore", ar: "Estore" },
   subtitle: { en: "Iraq's Leading E-commerce Platform", ar: "منصة التجارة الإلكترونية الرائدة في العراق" },
   description: {

@@ -1,9 +1,9 @@
 import type { Project } from "./types";
 
 const project: Project = {
-  id: 6,
+  id: 4,
   slug: "ima-portal",
-  order: 1,
+  order: 4,
   title: { en: "IMA Portal", ar: "بوابة نقابة الأطباء" },
   subtitle: { en: "Iraqi Medical Association — Basra Branch", ar: "نقابة أطباء العراق — فرع البصرة" },
   description: {

@@ -1,9 +1,9 @@
 import type { Project } from "./types";
 
 const project: Project = {
-  id: 4,
+  id: 9,
   slug: "hoster",
-  order: 6,
+  order: 9,
   title: { en: "Hoster", ar: "Hoster" },
   subtitle: { en: "Web Hosting Platform", ar: "منصة الاستضافة السحابية" },
   description: {

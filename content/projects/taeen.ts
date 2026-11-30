@@ -1,9 +1,9 @@
 import type { Project } from "./types";
 
 const project: Project = {
-  id: 2,
+  id: 5,
   slug: "taeen",
-  order: 4,
+  order: 5,
   title: { en: "Taeen Platform", ar: "منصة تعيين Taeen" },
   description: {
     en: "Taeen تعيين - Iraq's Fastest Growing Recruitment Platform. Developed a modern recruitment platform connecting job seekers with opportunities across Iraq.",
